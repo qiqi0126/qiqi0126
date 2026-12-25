@@ -33,6 +33,17 @@
 - **Windows 系统与自动化**：WinPerf 分级性能维护、Windows 10 LTSC 2019 装机套件与 Windows Script Kit 零散脚本合集。
 - **独立游戏**：雾港残灯（1v4 非对称对抗）与星环飞驰（3D 反重力竞速）。
 
+### 精选项目
+
+| 项目 | 简介 |
+| --- | --- |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/local-desktop-control@main/com.doubao/assets/icon.png" width="36" height="36" alt="Local Desktop Control"> **[local-desktop-control](https://github.com/qiqi0126/local-desktop-control)** | 让豆包直接操控 Windows 真实桌面：截屏、OCR、UI Automation、键鼠、窗口、剪贴板与批处理。 |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/dsh-doubao-bridge@main/assets/icon.png" width="36" height="36" alt="DSH Doubao Bridge"> **[dsh-doubao-bridge](https://github.com/qiqi0126/dsh-doubao-bridge)** | DSH ⇄ 豆包会话桥：双向、批量迁移历史会话，保留思考与工具调用，生成 SBC 无损归档、离线阅读器与自动校验。 |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/wechat-miniprogram-skill@main/assets/icon.png" width="36" height="36" alt="WeChat Mini Program Skill"> **[wechat-miniprogram-skill](https://github.com/qiqi0126/wechat-miniprogram-skill)** | 微信小程序全生命周期智能体技能：从注册备案到审核上线，覆盖工程、云开发、支付、合规与性能。 |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/vermilion-ui@main/assets/icon.png" width="36" height="36" alt="Vermilion UI"> **[vermilion-ui](https://github.com/qiqi0126/vermilion-ui)** | 朱砂鎏金红金界面设计与实现技能：组件、CSS、零依赖脚本、双语手册与可运行演示。 |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/ember-lamp@main/assets/icon.png" width="36" height="36" alt="Ember Lamp"> **[ember-lamp](https://github.com/qiqi0126/ember-lamp)** | 雾港残灯：原创 1v4 单人非对称对抗游戏，程序化港区、五名角色与潮汐缚魂，单文件离线可玩。 |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/orbital-rush@main/assets/icon.png" width="36" height="36" alt="Orbital Rush"> **[orbital-rush](https://github.com/qiqi0126/orbital-rush)** | 星环飞驰：原创 3D 反重力竞速游戏，3 条赛道、3 艘飞船、4 种模式与同机双人分屏。 |
+
 ### 全部项目
 
 #### 🖥️ 桌面控制与远程
@@ -110,6 +121,17 @@ I focus on four things: **making AI actually operate computers**, **shipping too
 - **AI apps & productivity tools**: PersonaClone text-style persona, FishHub self-hosted device hub, blind-watermark research scripts and Windows multi-level alert scripts.
 - **Windows systems & automation**: WinPerf tiered maintenance, the Windows 10 LTSC 2019 install kit and the Windows Script Kit toolbox.
 - **Indie games**: Ember Lamp (1v4 asymmetric survival) and ORBITAL RUSH (3D anti-gravity racing).
+
+### Featured Projects
+
+| Project | Description |
+| --- | --- |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/local-desktop-control@main/com.doubao/assets/icon.png" width="36" height="36" alt="Local Desktop Control"> **[local-desktop-control](https://github.com/qiqi0126/local-desktop-control)** | Let Doubao directly control the real Windows desktop: screenshots, OCR, UI Automation, mouse/keyboard, windows, clipboard and batching. |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/dsh-doubao-bridge@main/assets/icon.png" width="36" height="36" alt="DSH Doubao Bridge"> **[dsh-doubao-bridge](https://github.com/qiqi0126/dsh-doubao-bridge)** | DSH ⇄ Doubao session bridge: bidirectional batch migration with reasoning and tool calls preserved, lossless SBC archives, offline viewer and verification. |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/wechat-miniprogram-skill@main/assets/icon.png" width="36" height="36" alt="WeChat Mini Program Skill"> **[wechat-miniprogram-skill](https://github.com/qiqi0126/wechat-miniprogram-skill)** | Full-lifecycle WeChat Mini Program agent skill: from registration and filing to launch, covering engineering, cloud, payments, compliance and performance. |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/vermilion-ui@main/assets/icon.png" width="36" height="36" alt="Vermilion UI"> **[vermilion-ui](https://github.com/qiqi0126/vermilion-ui)** | Vermilion-and-gold UI craft skill: components, CSS, zero-dependency helpers, bilingual playbooks and runnable demos. |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/ember-lamp@main/assets/icon.png" width="36" height="36" alt="Ember Lamp"> **[ember-lamp](https://github.com/qiqi0126/ember-lamp)** | Ember Lamp: an original 1v4 single-player asymmetric game with a procedural harbor, five roles, tide and soul-binding — playable offline from one file. |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/orbital-rush@main/assets/icon.png" width="36" height="36" alt="Orbital Rush"> **[orbital-rush](https://github.com/qiqi0126/orbital-rush)** | ORBITAL RUSH: an original 3D anti-gravity racer with 3 tracks, 3 ships, 4 modes and local split-screen 2P. |
 
 ### All Projects
 
