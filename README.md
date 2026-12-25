@@ -24,11 +24,13 @@
 
 ### 关于我
 
-我专注做三件事：**让 AI 真正操作电脑**、**把工具链做到开箱即用**、**把想法做成能玩的独立游戏**。所有项目都提供中英双语 README、完整文档、版本发布与可复现的验证记录。
+我专注做四件事：**让 AI 真正操作电脑**、**把工具链做到开箱即用**、**让日常写作与系统自动化更省心**、**把想法做成能玩的独立游戏**。所有项目都提供中英双语 README、完整文档、版本发布与可复现的验证记录。
 
 - **DeepSeek Harness 插件与工具**：云服务器、本机桌面控制、ToDesk 远控、跨 Agent 协作、兼容修复与中文化。
 - **豆包本地桌面直控**：不经过虚拟桌面或云电脑，直接操控你面前这台 Windows 电脑。
-- **技能与设计系统**：微信小程序全生命周期技能、朱砂鎏金红金界面工坊。
+- **技能与设计系统**：微信小程序全生命周期技能、朱砂鎏金红金界面工坊、text-to-pdf 文字转排版 PDF 技能。
+- **AI 应用与效率工具**：文字风格分身 PersonaClone、自托管设备中枢 FishHub、图片盲水印研究脚本与 Windows 多级提醒脚本。
+- **Windows 系统与自动化**：WinPerf 分级性能维护、Windows 10 LTSC 2019 装机套件与 Windows Script Kit 零散脚本合集。
 - **独立游戏**：雾港残灯（1v4 非对称对抗）与星环飞驰（3D 反重力竞速）。
 
 ### 全部项目
@@ -56,6 +58,24 @@
 | --- | --- |
 | <img src="https://cdn.jsdelivr.net/gh/qiqi0126/wechat-miniprogram-skill@main/assets/icon.png" width="40" height="40" alt="WeChat Mini Program Skill"> **[wechat-miniprogram-skill](https://github.com/qiqi0126/wechat-miniprogram-skill)** | 微信小程序全生命周期智能体技能：从注册备案到审核上线，覆盖工程、组件 API、云开发、微信支付、合规与性能。 |
 | <img src="https://cdn.jsdelivr.net/gh/qiqi0126/vermilion-ui@main/assets/icon.png" width="40" height="40" alt="Vermilion UI"> **[vermilion-ui](https://github.com/qiqi0126/vermilion-ui)** | 朱砂鎏金高定界面工坊：中英双语红金界面设计与实现技能，含组件、CSS、零依赖交互脚本、双语手册与可运行演示。 |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/text-to-pdf@main/assets/icon.png" width="40" height="40" alt="text-to-pdf"> **[text-to-pdf](https://github.com/qiqi0126/text-to-pdf)** | 文字转排版 PDF 技能：把 Markdown / 纯文本转成带中文字体、标题、列表、代码块、表格、页码与自动分页的 PDF，支持 CLI 与 Python API。 |
+
+#### 🤖 AI 应用与效率工具
+
+| 项目 | 简介 |
+| --- | --- |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/persona-clone@main/assets/icon.png" width="40" height="40" alt="PersonaClone"> **[persona-clone](https://github.com/qiqi0126/persona-clone)** | PersonaClone 文字风格分身：本地语料检索、风格卡、对象画像与记忆驱动候选回复，含本地草稿面板、CLI、评测与可选 OneBot 守护。 |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/fishhub@main/assets/icon.png" width="40" height="40" alt="FishHub"> **[fishhub](https://github.com/qiqi0126/fishhub)** | FishHub 大肥鱼：纯 Python 标准库自托管设备中枢——响应式 Web 面板、PWA、分组权限、邀请码审核、设备命令 / 消息 / 截图上报与通用图标贴纸。 |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/blind-watermark-research@main/assets/icon.png" width="40" height="40" alt="Blind Watermark Research"> **[blind-watermark-research](https://github.com/qiqi0126/blind-watermark-research)** | 图片盲水印研究脚本集：WebP / RIFF 结构、LSB 自检、参数扫描、`blind-watermark` 提取实验与频域 / PNG 元数据提取；全部相对路径、不含示例图片。 |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/windows-alert-scripts@main/assets/icon.png" width="40" height="40" alt="Windows Alert Scripts"> **[windows-alert-scripts](https://github.com/qiqi0126/windows-alert-scripts)** | Windows 多级提醒脚本：四种仅依赖系统组件的提醒方式——置顶 MessageBox、Toast 横幅、VBScript Popup 与托盘气泡，可直接修改文案使用。 |
+
+#### ⚙️ Windows 系统与自动化
+
+| 项目 | 简介 |
+| --- | --- |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/win-perf@main/assets/icon.png" width="40" height="40" alt="WinPerf"> **[win-perf](https://github.com/qiqi0126/win-perf)** | WinPerf：仅依赖系统自带 PowerShell / CIM 的五级清理与性能维护，含受保护白名单、日志指标、注释回滚模板与计划任务模板。 |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/win10-ltsc2019-install-kit@main/assets/icon.png" width="40" height="40" alt="Win10 LTSC 2019 Install Kit"> **[win10-ltsc2019-install-kit](https://github.com/qiqi0126/win10-ltsc2019-install-kit)** | Windows 10 Enterprise LTSC 2019 装机与优化套件：分步安装 / 驱动清单、管理员一键优化与验收批处理、三页 A4 打印速查卡。 |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/windows-script-kit@main/assets/icon.png" width="40" height="40" alt="Windows Script Kit"> **[windows-script-kit](https://github.com/qiqi0126/windows-script-kit)** | Windows Script Kit：可配置自动化脚本合集——缓存清理（DryRun）、网络 / USB 优化、计划任务守护、下载监听、只读 GET 阶梯基准与 SSH / SFTP 远程执行。 |
 
 #### 🎮 独立游戏
 
@@ -81,11 +101,13 @@
 
 ### About Me
 
-I focus on three things: **making AI actually operate computers**, **shipping toolchains that work out of the box**, and **turning ideas into playable indie games**. Every project ships with a bilingual README, full docs, versioned releases and reproducible verification records.
+I focus on four things: **making AI actually operate computers**, **shipping toolchains that work out of the box**, **making writing and system automation effortless**, and **turning ideas into playable indie games**. Every project ships with a bilingual README, full docs, versioned releases and reproducible verification records.
 
 - **DeepSeek Harness plugins & tools**: cloud servers, local desktop control, ToDesk remote control, cross-agent collaboration, compatibility repair and Chinese localization.
 - **Doubao local desktop control**: drives the real Windows desktop in front of you — no virtual desktop, no cloud PC.
-- **Skills & design systems**: a full-lifecycle WeChat Mini Program skill and a vermilion-and-gold UI craft studio.
+- **Skills & design systems**: a full-lifecycle WeChat Mini Program skill, a vermilion-and-gold UI craft studio and the text-to-pdf typesetting skill.
+- **AI apps & productivity tools**: PersonaClone text-style persona, FishHub self-hosted device hub, blind-watermark research scripts and Windows multi-level alert scripts.
+- **Windows systems & automation**: WinPerf tiered maintenance, the Windows 10 LTSC 2019 install kit and the Windows Script Kit toolbox.
 - **Indie games**: Ember Lamp (1v4 asymmetric survival) and ORBITAL RUSH (3D anti-gravity racing).
 
 ### All Projects
@@ -113,6 +135,24 @@ I focus on three things: **making AI actually operate computers**, **shipping to
 | --- | --- |
 | <img src="https://cdn.jsdelivr.net/gh/qiqi0126/wechat-miniprogram-skill@main/assets/icon.png" width="40" height="40" alt="WeChat Mini Program Skill"> **[wechat-miniprogram-skill](https://github.com/qiqi0126/wechat-miniprogram-skill)** | Full-lifecycle agent skill for WeChat Mini Programs: from registration and filing to launch, covering engineering, components and APIs, Cloud Development, WeChat Pay, compliance and performance. |
 | <img src="https://cdn.jsdelivr.net/gh/qiqi0126/vermilion-ui@main/assets/icon.png" width="40" height="40" alt="Vermilion UI"> **[vermilion-ui](https://github.com/qiqi0126/vermilion-ui)** | Vermilion UI: a bilingual red-and-gold design-engineering skill with components, CSS, zero-dependency helpers, bilingual playbooks and runnable demos. |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/text-to-pdf@main/assets/icon.png" width="40" height="40" alt="text-to-pdf"> **[text-to-pdf](https://github.com/qiqi0126/text-to-pdf)** | Typeset PDF skill: converts Markdown / plain text into PDFs with CJK fonts, headings, lists, code blocks, tables, page numbers and pagination, via CLI or Python API. |
+
+#### 🤖 AI Apps & Productivity Tools
+
+| Project | Description |
+| --- | --- |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/persona-clone@main/assets/icon.png" width="40" height="40" alt="PersonaClone"> **[persona-clone](https://github.com/qiqi0126/persona-clone)** | PersonaClone text-style persona engine: local corpus retrieval, style cards, counterpart profiles and memories draft candidate replies, with a localhost panel, CLI, evaluator and optional OneBot runner. |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/fishhub@main/assets/icon.png" width="40" height="40" alt="FishHub"> **[fishhub](https://github.com/qiqi0126/fishhub)** | FishHub: zero-dependency Python standard-library self-hosted device hub — responsive web panel, PWA, group permissions, invite review, command/message/screenshot reporting and generic icons/stickers. |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/blind-watermark-research@main/assets/icon.png" width="40" height="40" alt="Blind Watermark Research"> **[blind-watermark-research](https://github.com/qiqi0126/blind-watermark-research)** | Blind-watermark research scripts: WebP / RIFF structure analysis, LSB self-checks, parameter scanning, `blind-watermark` extraction experiments and frequency / PNG metadata extraction; relative paths only, no bundled images. |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/windows-alert-scripts@main/assets/icon.png" width="40" height="40" alt="Windows Alert Scripts"> **[windows-alert-scripts](https://github.com/qiqi0126/windows-alert-scripts)** | Windows multi-level alert scripts: four system-only notification methods — topmost MessageBox, Toast banner, VBScript Popup and tray balloon — editable copy included. |
+
+#### ⚙️ Windows Systems & Automation
+
+| Project | Description |
+| --- | --- |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/win-perf@main/assets/icon.png" width="40" height="40" alt="WinPerf"> **[win-perf](https://github.com/qiqi0126/win-perf)** | WinPerf: five-level cleanup and performance maintenance using built-in PowerShell / CIM only, with protection allowlists, logs/metrics, commented rollback templates and a Task Scheduler template. |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/win10-ltsc2019-install-kit@main/assets/icon.png" width="40" height="40" alt="Win10 LTSC 2019 Install Kit"> **[win10-ltsc2019-install-kit](https://github.com/qiqi0126/win10-ltsc2019-install-kit)** | Windows 10 Enterprise LTSC 2019 install & tuning kit: step-by-step setup / driver checklists, elevated one-click tuning and acceptance batches, plus three printable A4 quick cards. |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/windows-script-kit@main/assets/icon.png" width="40" height="40" alt="Windows Script Kit"> **[windows-script-kit](https://github.com/qiqi0126/windows-script-kit)** | Windows Script Kit: configurable automation utilities for cache cleanup (DryRun), network/USB tuning, scheduled-task guards, download watching, GET-only step benchmarks and SSH / SFTP remote execution. |
 
 #### 🎮 Indie Games
 
