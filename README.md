@@ -26,7 +26,7 @@
 
 我专注做四件事：**让 AI 真正操作电脑**、**把工具链做到开箱即用**、**让日常写作与系统自动化更省心**、**把想法做成能玩的独立游戏**。所有项目都提供中英双语 README、完整文档、版本发布与可复现的验证记录。
 
-- **DeepSeek Harness 插件与工具**：云服务器、本机桌面控制、ToDesk 远控、跨 Agent 协作、兼容修复与中文化。
+- **DeepSeek Harness 插件与工具**：云服务器、本机桌面控制、ToDesk 远控、跨 Agent 协作、兼容修复、中文化与 DSH ⇄ 豆包会话迁移。
 - **豆包本地桌面直控**：不经过虚拟桌面或云电脑，直接操控你面前这台 Windows 电脑。
 - **技能与设计系统**：微信小程序全生命周期技能、朱砂鎏金红金界面工坊、text-to-pdf 文字转排版 PDF 技能。
 - **AI 应用与效率工具**：文字风格分身 PersonaClone、自托管设备中枢 FishHub、图片盲水印研究脚本与 Windows 多级提醒脚本。
@@ -51,6 +51,7 @@
 | <img src="https://cdn.jsdelivr.net/gh/qiqi0126/dsh-cross-agent-kit@main/assets/icon.png" width="40" height="40" alt="DSH Cross-Agent Kit"> **[dsh-cross-agent-kit](https://github.com/qiqi0126/dsh-cross-agent-kit)** | 跨 Agent 协作套件：无损会话迁移、跨会话共享记忆、模型切换、Trans Agent 预设与跨会话消息。 |
 | <img src="https://cdn.jsdelivr.net/gh/qiqi0126/dsh-compat-fix@main/assets/icon.png" width="40" height="40" alt="DSH Compat Fix"> **[dsh-compat-fix](https://github.com/qiqi0126/dsh-compat-fix)** | DSH desktop profile 兼容性修复：快照、幂等依赖对齐、pnpm 重装、版本校验与一键完整回滚。 |
 | <img src="https://cdn.jsdelivr.net/gh/qiqi0126/dsh-zh-localization@main/assets/icon.png" width="40" height="40" alt="DSH Chinese Localization"> **[dsh-zh-localization](https://github.com/qiqi0126/dsh-zh-localization)** | DSH 中文化工具集：为插件详情页安全写入 `meta.detail` 指向中文文档，带自动备份、幂等回滚与本地化审计。 |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/dsh-doubao-bridge@main/assets/icon.png" width="40" height="40" alt="DSH Doubao Bridge"> **[dsh-doubao-bridge](https://github.com/qiqi0126/dsh-doubao-bridge)** | DSH ⇄ 豆包会话桥：在 DeepSeek Harness 与豆包工作之间双向、批量、可验证地迁移历史会话，保留思考、工具调用与结果，生成 SBC 无损归档、离线阅读器与自动校验。 |
 
 #### 🛠️ 技能与设计系统
 
@@ -103,7 +104,7 @@
 
 I focus on four things: **making AI actually operate computers**, **shipping toolchains that work out of the box**, **making writing and system automation effortless**, and **turning ideas into playable indie games**. Every project ships with a bilingual README, full docs, versioned releases and reproducible verification records.
 
-- **DeepSeek Harness plugins & tools**: cloud servers, local desktop control, ToDesk remote control, cross-agent collaboration, compatibility repair and Chinese localization.
+- **DeepSeek Harness plugins & tools**: cloud servers, local desktop control, ToDesk remote control, cross-agent collaboration, compatibility repair, Chinese localization and the DSH ⇄ Doubao session bridge.
 - **Doubao local desktop control**: drives the real Windows desktop in front of you — no virtual desktop, no cloud PC.
 - **Skills & design systems**: a full-lifecycle WeChat Mini Program skill, a vermilion-and-gold UI craft studio and the text-to-pdf typesetting skill.
 - **AI apps & productivity tools**: PersonaClone text-style persona, FishHub self-hosted device hub, blind-watermark research scripts and Windows multi-level alert scripts.
@@ -128,6 +129,7 @@ I focus on four things: **making AI actually operate computers**, **shipping too
 | <img src="https://cdn.jsdelivr.net/gh/qiqi0126/dsh-cross-agent-kit@main/assets/icon.png" width="40" height="40" alt="DSH Cross-Agent Kit"> **[dsh-cross-agent-kit](https://github.com/qiqi0126/dsh-cross-agent-kit)** | Cross-agent collaboration kit: lossless session migration, shared cross-session memory, model switching, the Trans Agent preset and cross-session messaging. |
 | <img src="https://cdn.jsdelivr.net/gh/qiqi0126/dsh-compat-fix@main/assets/icon.png" width="40" height="40" alt="DSH Compat Fix"> **[dsh-compat-fix](https://github.com/qiqi0126/dsh-compat-fix)** | Compatibility repair for DSH desktop profiles: snapshot, idempotent dependency alignment, pnpm reinstall, verification and full rollback. |
 | <img src="https://cdn.jsdelivr.net/gh/qiqi0126/dsh-zh-localization@main/assets/icon.png" width="40" height="40" alt="DSH Chinese Localization"> **[dsh-zh-localization](https://github.com/qiqi0126/dsh-zh-localization)** | Chinese localization toolkit for DSH: safely writes `meta.detail` so plugin detail pages show bundled Chinese docs, with backups, rollback and audits. |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/dsh-doubao-bridge@main/assets/icon.png" width="40" height="40" alt="DSH Doubao Bridge"> **[dsh-doubao-bridge](https://github.com/qiqi0126/dsh-doubao-bridge)** | DSH ⇄ Doubao session bridge: bidirectional, batch, verifiable session migration between DeepSeek Harness and Doubao Work, preserving reasoning, tool calls and results with lossless SBC archives, an offline viewer and verification. |
 
 #### 🛠️ Skills & Design Systems
 
