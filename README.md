@@ -28,7 +28,7 @@
 
 - **DeepSeek Harness 插件与工具**：云服务器、本机桌面控制、ToDesk 远控、跨 Agent 协作、兼容修复、中文化与 DSH ⇄ 豆包会话迁移。
 - **豆包本地桌面直控**：不经过虚拟桌面或云电脑，直接操控你面前这台 Windows 电脑。
-- **技能与设计系统**：微信小程序全生命周期技能、朱砂鎏金红金界面工坊、text-to-pdf 文字转排版 PDF 技能。
+- **技能与设计系统**：微信小程序全生命周期技能、朱砂鎏金红金界面工坊、text-to-pdf 文字转排版 PDF 技能、game-cheat-engineering 游戏外挂工程技能。
 - **AI 应用与效率工具**：文字风格分身 PersonaClone、自托管设备中枢 FishHub、图片盲水印研究脚本与 Windows 多级提醒脚本。
 - **Windows 系统与自动化**：WinPerf 分级性能维护、Windows 10 LTSC 2019 装机套件与 Windows Script Kit 零散脚本合集。
 - **独立游戏**：雾港残灯（1v4 非对称对抗）与星环飞驰（3D 反重力竞速）。
@@ -71,6 +71,7 @@
 | <img src="https://cdn.jsdelivr.net/gh/qiqi0126/wechat-miniprogram-skill@main/assets/icon.png" width="40" height="40" alt="WeChat Mini Program Skill"> **[wechat-miniprogram-skill](https://github.com/qiqi0126/wechat-miniprogram-skill)** | 微信小程序全生命周期智能体技能：从注册备案到审核上线，覆盖工程、组件 API、云开发、微信支付、合规与性能。 |
 | <img src="https://cdn.jsdelivr.net/gh/qiqi0126/vermilion-ui@main/assets/icon.png" width="40" height="40" alt="Vermilion UI"> **[vermilion-ui](https://github.com/qiqi0126/vermilion-ui)** | 朱砂鎏金高定界面工坊：中英双语红金界面设计与实现技能，含组件、CSS、零依赖交互脚本、双语手册与可运行演示。 |
 | <img src="https://cdn.jsdelivr.net/gh/qiqi0126/text-to-pdf@main/assets/icon.png" width="40" height="40" alt="text-to-pdf"> **[text-to-pdf](https://github.com/qiqi0126/text-to-pdf)** | 文字转排版 PDF 技能：把 Markdown / 纯文本转成带中文字体、标题、列表、代码块、表格、页码与自动分页的 PDF，支持 CLI 与 Python API。 |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/game-cheat-engineering@main/assets/icon.png" width="40" height="40" alt="Game Cheat Engineering"> **[game-cheat-engineering](https://github.com/qiqi0126/game-cheat-engineering)** | 游戏外挂工程技能：八阶段工作流、九章参考、特征码扫描 / 数学 / 自瞄模拟 / 校验工具，以及外部 / 内部 / 驱动 / Frida 模板。 |
 
 #### 🤖 AI 应用与效率工具
 
@@ -117,7 +118,7 @@ I focus on four things: **making AI actually operate computers**, **shipping too
 
 - **DeepSeek Harness plugins & tools**: cloud servers, local desktop control, ToDesk remote control, cross-agent collaboration, compatibility repair, Chinese localization and the DSH ⇄ Doubao session bridge.
 - **Doubao local desktop control**: drives the real Windows desktop in front of you — no virtual desktop, no cloud PC.
-- **Skills & design systems**: a full-lifecycle WeChat Mini Program skill, a vermilion-and-gold UI craft studio and the text-to-pdf typesetting skill.
+- **Skills & design systems**: a full-lifecycle WeChat Mini Program skill, a vermilion-and-gold UI craft studio, the text-to-pdf typesetting skill and the game-cheat-engineering skill.
 - **AI apps & productivity tools**: PersonaClone text-style persona, FishHub self-hosted device hub, blind-watermark research scripts and Windows multi-level alert scripts.
 - **Windows systems & automation**: WinPerf tiered maintenance, the Windows 10 LTSC 2019 install kit and the Windows Script Kit toolbox.
 - **Indie games**: Ember Lamp (1v4 asymmetric survival) and ORBITAL RUSH (3D anti-gravity racing).
@@ -160,6 +161,7 @@ I focus on four things: **making AI actually operate computers**, **shipping too
 | <img src="https://cdn.jsdelivr.net/gh/qiqi0126/wechat-miniprogram-skill@main/assets/icon.png" width="40" height="40" alt="WeChat Mini Program Skill"> **[wechat-miniprogram-skill](https://github.com/qiqi0126/wechat-miniprogram-skill)** | Full-lifecycle agent skill for WeChat Mini Programs: from registration and filing to launch, covering engineering, components and APIs, Cloud Development, WeChat Pay, compliance and performance. |
 | <img src="https://cdn.jsdelivr.net/gh/qiqi0126/vermilion-ui@main/assets/icon.png" width="40" height="40" alt="Vermilion UI"> **[vermilion-ui](https://github.com/qiqi0126/vermilion-ui)** | Vermilion UI: a bilingual red-and-gold design-engineering skill with components, CSS, zero-dependency helpers, bilingual playbooks and runnable demos. |
 | <img src="https://cdn.jsdelivr.net/gh/qiqi0126/text-to-pdf@main/assets/icon.png" width="40" height="40" alt="text-to-pdf"> **[text-to-pdf](https://github.com/qiqi0126/text-to-pdf)** | Typeset PDF skill: converts Markdown / plain text into PDFs with CJK fonts, headings, lists, code blocks, tables, page numbers and pagination, via CLI or Python API. |
+| <img src="https://cdn.jsdelivr.net/gh/qiqi0126/game-cheat-engineering@main/assets/icon.png" width="40" height="40" alt="Game Cheat Engineering"> **[game-cheat-engineering](https://github.com/qiqi0126/game-cheat-engineering)** | Game-cheat engineering skill: eight-stage workflow, nine reference chapters, pattern-scan / math / aim-simulation / validation tools, plus external / internal / driver / Frida templates. |
 
 #### 🤖 AI Apps & Productivity Tools
 
